@@ -116,12 +116,6 @@ print(investigate("Bees, distributed databases, and traffic lights"))
 | Multi-agent pattern | [`langgraph-swarm`](https://github.com/langchain-ai/langgraph-swarm-py) with `create_swarm` and `create_handoff_tool` |
 | LLM wrapper | `langchain-ollama` `ChatOllama` |
 
-## Limitations
-
-- A 3B-parameter model is fast and free but can be shallow or inconsistent. Swap `qwen2.5:3b` for a larger Ollama model if your runtime allows it.
-- Agents reason from what the model already knows. There is no web search, so treat connections as hypotheses to check.
-- In a swarm, the model decides when to hand off. Some runs take fewer hops than others.
-- If Colab disconnects, rerun the setup and model cells.
 
 ## Project structure
 
