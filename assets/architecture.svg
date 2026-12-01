@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Swarm architecture: the detective hands off to Concept, Pattern, Connection and Application agents, which hand off to each other before a final synthesis.">
+<title>Swarm architecture: the detective hands off to Concept, Pattern, Connection and Application agents, which hand off to each other before a final synthesis.</title>
+<style>
+
+.flow { animation: dash 1.6s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -28; } }
+.node { animation: breathe 4s ease-in-out infinite; }
+@keyframes breathe { 0%,100% { opacity: 1; } 50% { opacity: .82; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+<rect width="1200" height="470" rx="20" fill="#0B1222"/>
+<text x="40" y="46.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#F5B942" text-anchor="start">SWARM HANDOFFS</text>
+<text x="40" y="70.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#A3AED0" text-anchor="start">No central boss: each specialist can pass the case to any other through a handoff tool.</text>
+<g class="node">
+  <rect x="40" y="200" width="150" height="70" rx="14" fill="#141C33" stroke="#A3AED0" stroke-width="2"/>
+  <text x="115.0" y="237.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#EEF2FF">Your concepts</text>
+  <text x="115.0" y="261.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#A3AED0">2–3 ideas</text>
+</g>
+<g class="node">
+  <rect x="260" y="195" width="170" height="80" rx="14" fill="#141C33" stroke="#F5B942" stroke-width="2"/>
+  <text x="345.0" y="237.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#EEF2FF">Detective</text>
+  <text x="345.0" y="261.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#A3AED0">entry agent</text>
+</g>
+<g class="node">
+  <rect x="1010" y="195" width="160" height="80" rx="14" fill="#141C33" stroke="#F5B942" stroke-width="2"/>
+  <text x="1090.0" y="237.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#EEF2FF">Synthesis</text>
+  <text x="1090.0" y="261.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#A3AED0">final report</text>
+</g>
+<g class="node">
+  <rect x="560" y="110" width="170" height="70" rx="14" fill="#141C33" stroke="#F5B942" stroke-width="2"/>
+  <text x="645.0" y="147.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#EEF2FF">Concept</text>
+  <text x="645.0" y="171.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#A3AED0">mechanisms</text>
+</g>
+<g class="node">
+  <rect x="790" y="110" width="170" height="70" rx="14" fill="#141C33" stroke="#4FD1C5" stroke-width="2"/>
+  <text x="875.0" y="147.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#EEF2FF">Pattern</text>
+  <text x="875.0" y="171.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#A3AED0">shared structure</text>
+</g>
+<g class="node">
+  <rect x="560" y="300" width="170" height="70" rx="14" fill="#141C33" stroke="#A78BFA" stroke-width="2"/>
+  <text x="645.0" y="337.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#EEF2FF">Connection</text>
+  <text x="645.0" y="361.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#A3AED0">cross-domain map</text>
+</g>
+<g class="node">
+  <rect x="790" y="300" width="170" height="70" rx="14" fill="#141C33" stroke="#F472B6" stroke-width="2"/>
+  <text x="875.0" y="337.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#EEF2FF">Application</text>
+  <text x="875.0" y="361.0" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#A3AED0">use cases</text>
+</g>
+<path id="u" d="M190 235 L260 235" fill="none" stroke="#A3AED0" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="d1" d="M430 225 C490 225 500 145 560 145" fill="none" stroke="#F5B942" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="d2" d="M430 245 C490 245 500 335 560 335" fill="none" stroke="#F5B942" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="h1" d="M730 140 L790 140" fill="none" stroke="#4FD1C5" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="h2" d="M790 152 L730 152" fill="none" stroke="#F5B942" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="h3" d="M645 180 L645 300" fill="none" stroke="#A78BFA" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="h4" d="M875 180 L875 300" fill="none" stroke="#F472B6" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="h5" d="M730 335 L790 335" fill="none" stroke="#F472B6" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="h6" d="M720 180 L800 300" fill="none" stroke="#4FD1C5" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="h7" d="M800 180 L720 300" fill="none" stroke="#A78BFA" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="o1" d="M960 145 C990 145 980 225 1010 225" fill="none" stroke="#F5B942" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="o2" d="M960 335 C990 335 980 245 1010 245" fill="none" stroke="#F5B942" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="back" d="M1090 275 C1090 440 345 440 345 275" fill="none" stroke="#A3AED0" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<text x="718" y="430.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A3AED0" text-anchor="middle">control returns to the detective, which writes the synthesis</text>
+<circle r="4.5" fill="#EEF2FF" filter="url(#glow)"><animateMotion dur="1.6s" begin="0.0s" repeatCount="indefinite"><mpath href="#u" xlink:href="#u"/></animateMotion></circle>
+<circle r="4.5" fill="#F5B942" filter="url(#glow)"><animateMotion dur="2.2s" begin="-0.37s" repeatCount="indefinite"><mpath href="#d1" xlink:href="#d1"/></animateMotion></circle>
+<circle r="4.5" fill="#F5B942" filter="url(#glow)"><animateMotion dur="2.2s" begin="-0.74s" repeatCount="indefinite"><mpath href="#d2" xlink:href="#d2"/></animateMotion></circle>
+<circle r="4.5" fill="#4FD1C5" filter="url(#glow)"><animateMotion dur="1.4s" begin="-1.1099999999999999s" repeatCount="indefinite"><mpath href="#h1" xlink:href="#h1"/></animateMotion></circle>
+<circle r="4.5" fill="#F5B942" filter="url(#glow)"><animateMotion dur="1.4s" begin="-1.48s" repeatCount="indefinite"><mpath href="#h2" xlink:href="#h2"/></animateMotion></circle>
+<circle r="4.5" fill="#A78BFA" filter="url(#glow)"><animateMotion dur="1.8s" begin="-1.85s" repeatCount="indefinite"><mpath href="#h3" xlink:href="#h3"/></animateMotion></circle>
+<circle r="4.5" fill="#F472B6" filter="url(#glow)"><animateMotion dur="1.8s" begin="-2.2199999999999998s" repeatCount="indefinite"><mpath href="#h4" xlink:href="#h4"/></animateMotion></circle>
+<circle r="4.5" fill="#F472B6" filter="url(#glow)"><animateMotion dur="1.4s" begin="-2.59s" repeatCount="indefinite"><mpath href="#h5" xlink:href="#h5"/></animateMotion></circle>
+<circle r="4.5" fill="#4FD1C5" filter="url(#glow)"><animateMotion dur="2s" begin="-2.96s" repeatCount="indefinite"><mpath href="#h6" xlink:href="#h6"/></animateMotion></circle>
+<circle r="4.5" fill="#A78BFA" filter="url(#glow)"><animateMotion dur="2s" begin="-3.33s" repeatCount="indefinite"><mpath href="#h7" xlink:href="#h7"/></animateMotion></circle>
+<circle r="4.5" fill="#F5B942" filter="url(#glow)"><animateMotion dur="2s" begin="-3.7s" repeatCount="indefinite"><mpath href="#o1" xlink:href="#o1"/></animateMotion></circle>
+<circle r="4.5" fill="#F5B942" filter="url(#glow)"><animateMotion dur="2s" begin="-4.07s" repeatCount="indefinite"><mpath href="#o2" xlink:href="#o2"/></animateMotion></circle>
+<circle r="4.5" fill="#A3AED0" filter="url(#glow)"><animateMotion dur="5s" begin="-4.4399999999999995s" repeatCount="indefinite"><mpath href="#back" xlink:href="#back"/></animateMotion></circle>
+</svg>

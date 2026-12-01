@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="The Concept Detective. A multi-agent swarm that finds hidden links between unrelated concepts.">
+<title>The Concept Detective. A multi-agent swarm that finds hidden links between unrelated concepts.</title>
+<style>
+
+.flow { animation: dash 1.4s linear infinite; }
+@keyframes dash { to { stroke-dashoffset: -28; } }
+.lens { animation: orbit 9s ease-in-out infinite; transform-origin: 900px 210px; }
+@keyframes orbit { 0% { transform: rotate(0deg); } 50% { transform: rotate(180deg); } 100% { transform: rotate(360deg); } }
+.ring { animation: ping 3s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes ping { 0% { transform: scale(.6); opacity: .9; } 100% { transform: scale(1.9); opacity: 0; } }
+.idea { opacity: 0; animation: fade 9s ease-in-out infinite; }
+@keyframes fade { 0%,100% { opacity: 0; } 15%,40% { opacity: 1; } 55% { opacity: 0; } }
+.title { opacity: 0; animation: in .9s ease-out forwards; }
+@keyframes in { from { opacity: 0; transform: translateX(-16px); } to { opacity: 1; transform: none; } }
+.star { animation: tw 4s ease-in-out infinite; }
+@keyframes tw { 0%,100% { opacity: .15; } 50% { opacity: .8; } }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1222"/><stop offset="1" stop-color="#1B2547"/></linearGradient>
+<radialGradient id="halo" cx="900" cy="210" r="260" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F5B942" stop-opacity=".18"/><stop offset="1" stop-color="#F5B942" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="24" fill="url(#halo)"/>
+<circle class="star" cx="231" cy="384" r="2" fill="#fff" style="animation-delay:2.61s"/>
+<circle class="star" cx="831" cy="260" r="1" fill="#fff" style="animation-delay:1.91s"/>
+<circle class="star" cx="156" cy="25" r="1" fill="#fff" style="animation-delay:1.76s"/>
+<circle class="star" cx="842" cy="296" r="2" fill="#fff" style="animation-delay:0.15s"/>
+<circle class="star" cx="612" cy="45" r="2" fill="#fff" style="animation-delay:1.77s"/>
+<circle class="star" cx="1119" cy="199" r="2" fill="#fff" style="animation-delay:3.32s"/>
+<circle class="star" cx="459" cy="28" r="2" fill="#fff" style="animation-delay:0.75s"/>
+<circle class="star" cx="654" cy="163" r="1" fill="#fff" style="animation-delay:1.02s"/>
+<circle class="star" cx="782" cy="59" r="1" fill="#fff" style="animation-delay:2.10s"/>
+<circle class="star" cx="711" cy="358" r="1" fill="#fff" style="animation-delay:1.67s"/>
+<circle class="star" cx="814" cy="274" r="1.5" fill="#fff" style="animation-delay:0.57s"/>
+<circle class="star" cx="1141" cy="168" r="1" fill="#fff" style="animation-delay:3.56s"/>
+<circle class="star" cx="658" cy="275" r="1.5" fill="#fff" style="animation-delay:2.26s"/>
+<circle class="star" cx="887" cy="321" r="2" fill="#fff" style="animation-delay:3.85s"/>
+<circle class="star" cx="944" cy="97" r="1" fill="#fff" style="animation-delay:1.98s"/>
+<circle class="star" cx="551" cy="37" r="1" fill="#fff" style="animation-delay:1.72s"/>
+<circle class="star" cx="186" cy="38" r="1" fill="#fff" style="animation-delay:1.35s"/>
+<circle class="star" cx="967" cy="335" r="2" fill="#fff" style="animation-delay:3.20s"/>
+<circle class="star" cx="1114" cy="346" r="1.5" fill="#fff" style="animation-delay:3.26s"/>
+<circle class="star" cx="985" cy="373" r="1" fill="#fff" style="animation-delay:2.62s"/>
+<circle class="star" cx="722" cy="89" r="1.5" fill="#fff" style="animation-delay:1.35s"/>
+<circle class="star" cx="420" cy="49" r="2" fill="#fff" style="animation-delay:3.83s"/>
+<circle class="star" cx="865" cy="118" r="1" fill="#fff" style="animation-delay:3.43s"/>
+<circle class="star" cx="923" cy="156" r="1.5" fill="#fff" style="animation-delay:3.85s"/>
+<circle class="star" cx="912" cy="397" r="1" fill="#fff" style="animation-delay:0.18s"/>
+<circle class="star" cx="676" cy="339" r="1" fill="#fff" style="animation-delay:3.07s"/>
+<circle class="star" cx="1163" cy="116" r="1.5" fill="#fff" style="animation-delay:2.67s"/>
+<circle class="star" cx="682" cy="66" r="1" fill="#fff" style="animation-delay:3.48s"/>
+<circle class="star" cx="698" cy="105" r="2" fill="#fff" style="animation-delay:2.28s"/>
+<circle class="star" cx="72" cy="36" r="2" fill="#fff" style="animation-delay:3.71s"/>
+<circle class="star" cx="751" cy="372" r="1" fill="#fff" style="animation-delay:3.19s"/>
+<circle class="star" cx="689" cy="24" r="1" fill="#fff" style="animation-delay:3.69s"/>
+<circle class="star" cx="681" cy="162" r="1" fill="#fff" style="animation-delay:2.44s"/>
+<circle class="star" cx="678" cy="93" r="1.5" fill="#fff" style="animation-delay:0.46s"/>
+<circle class="star" cx="860" cy="332" r="2" fill="#fff" style="animation-delay:3.51s"/>
+<circle class="star" cx="762" cy="163" r="1" fill="#fff" style="animation-delay:3.51s"/>
+<circle class="star" cx="141" cy="46" r="1" fill="#fff" style="animation-delay:0.65s"/>
+<circle class="star" cx="133" cy="392" r="1.5" fill="#fff" style="animation-delay:3.27s"/>
+<circle class="star" cx="1024" cy="313" r="2" fill="#fff" style="animation-delay:3.66s"/>
+<circle class="star" cx="1103" cy="164" r="2" fill="#fff" style="animation-delay:0.11s"/>
+<path id="m0" d="M900 70 Q997.5 160.0 1060 210" fill="none" stroke="#A3AED0" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="m1" d="M900 70 Q900.0 210.0 900 350" fill="none" stroke="#A3AED0" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="m2" d="M900 70 Q837.5 120.0 740 210" fill="none" stroke="#A3AED0" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="m3" d="M1060 210 Q962.5 300.0 900 350" fill="none" stroke="#A3AED0" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="m4" d="M1060 210 Q900.0 210.0 740 210" fill="none" stroke="#A3AED0" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="m5" d="M900 350 Q802.5 260.0 740 210" fill="none" stroke="#A3AED0" stroke-opacity=".55" stroke-width="2" stroke-dasharray="6 8" class="flow"/>
+<path id="s0" d="M900 210 L900 70" fill="none" stroke="#F5B942" stroke-opacity=".55" stroke-width="2"/>
+<path id="s1" d="M900 210 L1060 210" fill="none" stroke="#4FD1C5" stroke-opacity=".55" stroke-width="2"/>
+<path id="s2" d="M900 210 L900 350" fill="none" stroke="#A78BFA" stroke-opacity=".55" stroke-width="2"/>
+<path id="s3" d="M900 210 L740 210" fill="none" stroke="#F472B6" stroke-opacity=".55" stroke-width="2"/>
+<circle r="4" fill="#F5B942" filter="url(#glow)"><animateMotion dur="3.2s" begin="0.0s" repeatCount="indefinite"><mpath href="#m0" xlink:href="#m0"/></animateMotion></circle>
+<circle r="4" fill="#F5B942" filter="url(#glow)"><animateMotion dur="3.5500000000000003s" begin="-0.7s" repeatCount="indefinite"><mpath href="#m1" xlink:href="#m1"/></animateMotion></circle>
+<circle r="4" fill="#F5B942" filter="url(#glow)"><animateMotion dur="3.9000000000000004s" begin="-1.4s" repeatCount="indefinite"><mpath href="#m2" xlink:href="#m2"/></animateMotion></circle>
+<circle r="4" fill="#4FD1C5" filter="url(#glow)"><animateMotion dur="4.25s" begin="-2.0999999999999996s" repeatCount="indefinite"><mpath href="#m3" xlink:href="#m3"/></animateMotion></circle>
+<circle r="4" fill="#4FD1C5" filter="url(#glow)"><animateMotion dur="4.6s" begin="-2.8s" repeatCount="indefinite"><mpath href="#m4" xlink:href="#m4"/></animateMotion></circle>
+<circle r="4" fill="#A78BFA" filter="url(#glow)"><animateMotion dur="4.95s" begin="-3.5s" repeatCount="indefinite"><mpath href="#m5" xlink:href="#m5"/></animateMotion></circle>
+<circle r="3.5" fill="#F5B942" filter="url(#glow)"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite"><mpath href="#s0" xlink:href="#s0"/></animateMotion></circle>
+<circle r="3.5" fill="#F5B942" filter="url(#glow)"><animateMotion dur="2.4s" begin="-0.6s" repeatCount="indefinite"><mpath href="#s1" xlink:href="#s1"/></animateMotion></circle>
+<circle r="3.5" fill="#F5B942" filter="url(#glow)"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite"><mpath href="#s2" xlink:href="#s2"/></animateMotion></circle>
+<circle r="3.5" fill="#F5B942" filter="url(#glow)"><animateMotion dur="2.4s" begin="-1.7999999999999998s" repeatCount="indefinite"><mpath href="#s3" xlink:href="#s3"/></animateMotion></circle>
+<circle class="ring" cx="900" cy="70" r="26" fill="none" stroke="#F5B942" stroke-width="2" style="animation-delay:0.0s"/>
+<circle cx="900" cy="70" r="28" fill="#141C33" stroke="#F5B942" stroke-width="3"/>
+<text x="900" y="78" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#F5B942">C</text>
+<text x="900" y="30" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A3AED0">Concept</text>
+<circle class="ring" cx="1060" cy="210" r="26" fill="none" stroke="#4FD1C5" stroke-width="2" style="animation-delay:0.7s"/>
+<circle cx="1060" cy="210" r="28" fill="#141C33" stroke="#4FD1C5" stroke-width="3"/>
+<text x="1060" y="218" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#4FD1C5">P</text>
+<text x="1060" y="260" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A3AED0">Pattern</text>
+<circle class="ring" cx="900" cy="350" r="26" fill="none" stroke="#A78BFA" stroke-width="2" style="animation-delay:1.4s"/>
+<circle cx="900" cy="350" r="28" fill="#141C33" stroke="#A78BFA" stroke-width="3"/>
+<text x="900" y="358" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#A78BFA">X</text>
+<text x="900" y="400" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A3AED0">Connection</text>
+<circle class="ring" cx="740" cy="210" r="26" fill="none" stroke="#F472B6" stroke-width="2" style="animation-delay:2.0999999999999996s"/>
+<circle cx="740" cy="210" r="28" fill="#141C33" stroke="#F472B6" stroke-width="3"/>
+<text x="740" y="218" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#F472B6">A</text>
+<text x="740" y="260" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A3AED0">Application</text>
+<circle cx="900" cy="210" r="50" fill="#141C33" stroke="#F5B942" stroke-width="3"/>
+<circle cx="900" cy="204" r="13" fill="none" stroke="#F5B942" stroke-width="4"/>
+<path d="M909 213 L919 223" stroke="#F5B942" stroke-width="5" stroke-linecap="round"/>
+<text x="900" y="241" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#F5B942" letter-spacing="1.5">DETECTIVE</text>
+<g class="lens"><g transform="translate(992,118)" filter="url(#glow)">
+  <circle r="16" fill="#F5B942" fill-opacity=".12" stroke="#F5B942" stroke-width="3"/>
+  <path d="M11 11 L22 22" stroke="#F5B942" stroke-width="5" stroke-linecap="round"/>
+</g></g>
+<text class="idea" x="640" y="90" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4FD1C5" style="animation-delay:0.0s">“ant colonies”</text>
+<text class="idea" x="1050" y="330" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4FD1C5" style="animation-delay:1.5s">“internet routing”</text>
+<text class="idea" x="650" y="345" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4FD1C5" style="animation-delay:3.0s">“urban traffic”</text>
+<text class="idea" x="1080" y="95" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4FD1C5" style="animation-delay:4.5s">“bees”</text>
+<text class="idea" x="610" y="300" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4FD1C5" style="animation-delay:6.0s">“distributed databases”</text>
+<text class="idea" x="1040" y="375" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="13" fill="#4FD1C5" style="animation-delay:7.5s">“traffic lights”</text>
+<g class="title">
+<text x="64" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#F5B942" letter-spacing="3">MULTI-AGENT SWARM</text>
+<text x="62" y="156.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#EEF2FF" text-anchor="start">The Concept</text>
+<text x="62" y="223.2" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#EEF2FF" text-anchor="start">Detective</text>
+<text x="64" y="262.0" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#A3AED0" text-anchor="start">Give it two or three unrelated ideas.</text>
+<text x="64" y="290.35" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#A3AED0" text-anchor="start">Five agents hunt down the links between them.</text>
+<g class="chip"><rect x="64" y="330" width="151" height="32" rx="16" fill="none" stroke="#F5B942" stroke-width="1.5"/><text x="139.5" y="351" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#EEF2FF">LangGraph Swarm</text></g>
+<g class="chip"><rect x="225" y="330" width="183" height="32" rx="16" fill="none" stroke="#F5B942" stroke-width="1.5"/><text x="316.5" y="351" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#EEF2FF">Ollama · qwen2.5:3b</text></g>
+<g class="chip"><rect x="418" y="330" width="110" height="32" rx="16" fill="none" stroke="#F5B942" stroke-width="1.5"/><text x="473.0" y="351" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#EEF2FF">No API key</text></g>
+</g>
+</svg>
